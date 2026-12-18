@@ -65,9 +65,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## AI Usage Disclosure
-
-AI tools were used to assist with scaffolding, code structure, validation edge cases, and documentation for this project. All files and behaviors have been reviewed to ensure clarity and end-to-end correctness.
 
 ## Unfinished / Out of Scope
 
